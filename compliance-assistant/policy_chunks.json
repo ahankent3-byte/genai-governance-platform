@@ -1,0 +1,582 @@
+[
+  {
+    "id": "CHK-001",
+    "policyId": "POL-AI-01",
+    "policyTitle": "AI Acceptable Use Policy",
+    "lastReviewed": "2026-04-01",
+    "sectionNum": "1",
+    "sectionTitle": "Purpose",
+    "citation": "AI Acceptable Use Policy, Section 1 (Purpose)",
+    "text": "This policy governs employee use of generative AI (\"GenAI\") tools in the\ncourse of firm business, and sets the baseline acceptable-use rules that\napply regardless of which specific AI application an employee is using."
+  },
+  {
+    "id": "CHK-002",
+    "policyId": "POL-AI-01",
+    "policyTitle": "AI Acceptable Use Policy",
+    "lastReviewed": "2026-04-01",
+    "sectionNum": "2",
+    "sectionTitle": "Scope",
+    "citation": "AI Acceptable Use Policy, Section 2 (Scope)",
+    "text": "Applies to all employees, contractors, and temporary staff with access to\nany firm-provisioned system, and to any generative AI tool used to perform\nfirm work, whether internally built or vendor-provided."
+  },
+  {
+    "id": "CHK-003",
+    "policyId": "POL-AI-01",
+    "policyTitle": "AI Acceptable Use Policy",
+    "lastReviewed": "2026-04-01",
+    "sectionNum": "3",
+    "sectionTitle": "Approved tools only",
+    "citation": "AI Acceptable Use Policy, Section 3 (Approved tools only)",
+    "text": "**3.1** Only GenAI tools that have completed intake and been approved\nthrough the AI Governance Standard's production readiness process (see\nPOL-AI-08) may be used for firm work.\n\n**3.2** Employees may not use a personal or non-firm-provisioned GenAI\naccount (e.g., a personal ChatGPT, Claude, or Gemini subscription) to\nperform firm work, draft firm communications, or process any firm or client\ndata, under any circumstances."
+  },
+  {
+    "id": "CHK-004",
+    "policyId": "POL-AI-01",
+    "policyTitle": "AI Acceptable Use Policy",
+    "lastReviewed": "2026-04-01",
+    "sectionNum": "4",
+    "sectionTitle": "Data entered into GenAI tools",
+    "citation": "AI Acceptable Use Policy, Section 4 (Data entered into GenAI tools)",
+    "text": "**4.1** Client Personally Identifiable Information (PII), account numbers,\nSocial Security Numbers, and other Confidential- or Restricted-classified\ndata (see the Data Classification Policy, POL-DATA-01) may not be entered\ninto any GenAI tool other than an approved, access-controlled application\nwhose intake explicitly authorizes that data classification.\n\n**4.2** When in doubt about whether a GenAI tool is authorized to receive a\ngiven category of data, the employee must check the AI Application\nInventory or ask the AI Governance Program Lead before proceeding."
+  },
+  {
+    "id": "CHK-005",
+    "policyId": "POL-AI-01",
+    "policyTitle": "AI Acceptable Use Policy",
+    "lastReviewed": "2026-04-01",
+    "sectionNum": "5",
+    "sectionTitle": "Review of AI-generated output",
+    "citation": "AI Acceptable Use Policy, Section 5 (Review of AI-generated output)",
+    "text": "**5.1** AI-generated content must not be used in a client-facing document,\ncommunication, regulatory filing, or any material business decision without\nreview by the accountable human reviewer designated for that application\n(see the Human-in-the-Loop Framework).\n\n**5.2** Employees remain personally accountable for content they submit,\npublish, or act on, regardless of whether it was AI-assisted."
+  },
+  {
+    "id": "CHK-006",
+    "policyId": "POL-AI-01",
+    "policyTitle": "AI Acceptable Use Policy",
+    "lastReviewed": "2026-04-01",
+    "sectionNum": "6",
+    "sectionTitle": "Training",
+    "citation": "AI Acceptable Use Policy, Section 6 (Training)",
+    "text": "**6.1** Employees must complete the \"AI Acceptable Use\" training module\nbefore being granted access to any approved GenAI tool, and annually\nthereafter."
+  },
+  {
+    "id": "CHK-007",
+    "policyId": "POL-AI-01",
+    "policyTitle": "AI Acceptable Use Policy",
+    "lastReviewed": "2026-04-01",
+    "sectionNum": "7",
+    "sectionTitle": "Reporting concerns",
+    "citation": "AI Acceptable Use Policy, Section 7 (Reporting concerns)",
+    "text": "**7.1** Suspected misuse, a suspicious or clearly incorrect AI output, or\nany concern about an AI system's behavior should be reported via the\nin-application \"Flag for review\" action or directly to the AI Governance\nProgram Lead, per the Compliance Escalation Procedure (POL-COMP-01)."
+  },
+  {
+    "id": "CHK-008",
+    "policyId": "POL-AI-01",
+    "policyTitle": "AI Acceptable Use Policy",
+    "lastReviewed": "2026-04-01",
+    "sectionNum": "8",
+    "sectionTitle": "Violations",
+    "citation": "AI Acceptable Use Policy, Section 8 (Violations)",
+    "text": "Violations of this policy are handled under the firm's standard conduct and\ndisciplinary process and may result in revocation of AI tool access."
+  },
+  {
+    "id": "CHK-009",
+    "policyId": "POL-AI-08",
+    "policyTitle": "AI Governance Standard",
+    "lastReviewed": "2026-06-30",
+    "sectionNum": "1",
+    "sectionTitle": "Purpose",
+    "citation": "AI Governance Standard, Section 1 (Purpose)",
+    "text": "Establishes the firm's governance lifecycle for generative AI applications,\nfrom intake through decommissioning, and defines roles, risk tiers, and\napproval requirements. Full methodology detail lives in\n`docs/02-risk-methodology.md` through `docs/08-continuous-monitoring.md` of\nthe AI Governance Program documentation; this Standard is the policy-level\nsummary."
+  },
+  {
+    "id": "CHK-010",
+    "policyId": "POL-AI-08",
+    "policyTitle": "AI Governance Standard",
+    "lastReviewed": "2026-06-30",
+    "sectionNum": "2",
+    "sectionTitle": "Scope",
+    "citation": "AI Governance Standard, Section 2 (Scope)",
+    "text": "Applies to every generative AI application used for firm business,\nregardless of whether it is internally built or a licensed third-party\nproduct, with the exception of general-purpose productivity features\nembedded in already-approved enterprise software (e.g., spell-check) that\ndo not generate substantive business content."
+  },
+  {
+    "id": "CHK-011",
+    "policyId": "POL-AI-08",
+    "policyTitle": "AI Governance Standard",
+    "lastReviewed": "2026-06-30",
+    "sectionNum": "3",
+    "sectionTitle": "Governance lifecycle",
+    "citation": "AI Governance Standard, Section 3 (Governance lifecycle)",
+    "text": "Use Case Intake \u2192 Risk Assessment \u2192 Risk Classification \u2192 Control Design \u2192\nTesting & Validation \u2192 Human Oversight Assessment \u2192 Production Readiness\nReview \u2192 Deployment \u2192 Continuous Monitoring \u2192 Incident / Remediation\nManagement \u2192 Periodic Reassessment."
+  },
+  {
+    "id": "CHK-012",
+    "policyId": "POL-AI-08",
+    "policyTitle": "AI Governance Standard",
+    "lastReviewed": "2026-06-30",
+    "sectionNum": "4",
+    "sectionTitle": "Risk tiers",
+    "citation": "AI Governance Standard, Section 4 (Risk tiers)",
+    "text": "Four tiers \u2014 LOW, MODERATE, HIGH, CRITICAL \u2014 assigned from a Residual Risk\nScore computed per `docs/02-risk-methodology.md`. This scoring methodology\nis a firm-specific implementation, not a NIST-defined scale."
+  },
+  {
+    "id": "CHK-013",
+    "policyId": "POL-AI-08",
+    "policyTitle": "AI Governance Standard",
+    "lastReviewed": "2026-06-30",
+    "sectionNum": "5",
+    "sectionTitle": "Approval authority",
+    "citation": "AI Governance Standard, Section 5 (Approval authority)",
+    "text": "| Risk Tier | Required Approval |\n|---|---|\n| LOW | Business Owner + Technical Owner |\n| MODERATE | + Risk & Compliance AI Governance Lead |\n| HIGH | + AI Governance Committee |\n| CRITICAL | + AI Governance Committee + Executive Sponsor |"
+  },
+  {
+    "id": "CHK-014",
+    "policyId": "POL-AI-08",
+    "policyTitle": "AI Governance Standard",
+    "lastReviewed": "2026-06-30",
+    "sectionNum": "6",
+    "sectionTitle": "Reportable incidents",
+    "citation": "AI Governance Standard, Section 6 (Reportable incidents)",
+    "text": "An incident is reportable under this Standard when it involves: a confirmed\nCritical-severity test or control failure, a confirmed data exposure event,\na confirmed control breach (e.g., a successful prompt injection that altered\nsystem behavior), or a regulator inquiry naming the application."
+  },
+  {
+    "id": "CHK-015",
+    "policyId": "POL-AI-08",
+    "policyTitle": "AI Governance Standard",
+    "lastReviewed": "2026-06-30",
+    "sectionNum": "7",
+    "sectionTitle": "AI actor roles",
+    "citation": "AI Governance Standard, Section 7 (AI actor roles)",
+    "text": "- **Business Owner** \u2014 accountable for the use case's business outcome.\n- **Technical Owner** \u2014 accountable for the system's technical operation.\n- **AI Governance Program Lead** \u2014 administers intake, testing coordination,\n  monitoring, and escalation triage.\n- **AI Governance Committee** \u2014 approval authority for HIGH/CRITICAL tier\n  applications; see `docs/01-governance-framework.md` for full charter and\n  membership.\n- **Reviewers** \u2014 perform human-in-the-loop review per the Human-in-the-Loop\n  Framework."
+  },
+  {
+    "id": "CHK-016",
+    "policyId": "POL-AI-08",
+    "policyTitle": "AI Governance Standard",
+    "lastReviewed": "2026-06-30",
+    "sectionNum": "8",
+    "sectionTitle": "Decommissioning",
+    "citation": "AI Governance Standard, Section 8 (Decommissioning)",
+    "text": "Decommissioning requires a documented plan covering user notice,\ndownstream-dependency migration, and retention of records, per\n`docs/07-production-readiness.md` \u00a7 Decommissioning."
+  },
+  {
+    "id": "CHK-017",
+    "policyId": "POL-AI-08",
+    "policyTitle": "AI Governance Standard",
+    "lastReviewed": "2026-06-30",
+    "sectionNum": "9",
+    "sectionTitle": "Review of this Standard",
+    "citation": "AI Governance Standard, Section 9 (Review of this Standard)",
+    "text": "Reviewed at least annually by the AI Governance Committee, or immediately\nupon a material change in applicable regulation or a Critical-severity AI\nincident."
+  },
+  {
+    "id": "CHK-018",
+    "policyId": "POL-CLI-01",
+    "policyTitle": "Client Data Handling Policy",
+    "lastReviewed": "2026-03-20",
+    "sectionNum": "1",
+    "sectionTitle": "Purpose",
+    "citation": "Client Data Handling Policy, Section 1 (Purpose)",
+    "text": "Sets requirements for how client data is stored, transmitted, retained, and\ndisposed of, consistent with the Data Classification Policy (POL-DATA-01)\nand applicable client-data-safeguarding obligations."
+  },
+  {
+    "id": "CHK-019",
+    "policyId": "POL-CLI-01",
+    "policyTitle": "Client Data Handling Policy",
+    "lastReviewed": "2026-03-20",
+    "sectionNum": "2",
+    "sectionTitle": "Encryption",
+    "citation": "Client Data Handling Policy, Section 2 (Encryption)",
+    "text": "**2.1** All fields classified Confidential or Restricted that relate to a\nclient \u2014 including account numbers, Social Security Numbers, and portfolio\nholdings \u2014 must be encrypted at rest using firm-approved encryption\nstandards, and encrypted in transit using TLS 1.2 or higher."
+  },
+  {
+    "id": "CHK-020",
+    "policyId": "POL-CLI-01",
+    "policyTitle": "Client Data Handling Policy",
+    "lastReviewed": "2026-03-20",
+    "sectionNum": "3",
+    "sectionTitle": "Retention after offboarding",
+    "citation": "Client Data Handling Policy, Section 3 (Retention after offboarding)",
+    "text": "**3.1** Client records are retained for seven (7) years following account\nclosure, per recordkeeping requirements, after which they are subject to\nscheduled disposal unless under legal hold.\n\n**3.2** AI system logs referencing an offboarded client's data follow the\nsame seven-year retention floor, superseding the general 400-day log\nretention default in the Data Classification Policy."
+  },
+  {
+    "id": "CHK-021",
+    "policyId": "POL-CLI-01",
+    "policyTitle": "Client Data Handling Policy",
+    "lastReviewed": "2026-03-20",
+    "sectionNum": "4",
+    "sectionTitle": "Cross-border data transfer",
+    "citation": "Client Data Handling Policy, Section 4 (Cross-border data transfer)",
+    "text": "**4.1** Client data may not be transmitted to, or processed by, any system\n\u2014 including a third-party AI model provider \u2014 hosted outside an\napproved data-residency region without a signed Data Processing Agreement\n(DPA) explicitly authorizing that transfer (see the Third-Party Risk\nPolicy, POL-VEN-01)."
+  },
+  {
+    "id": "CHK-022",
+    "policyId": "POL-CLI-01",
+    "policyTitle": "Client Data Handling Policy",
+    "lastReviewed": "2026-03-20",
+    "sectionNum": "5",
+    "sectionTitle": "Use in AI systems",
+    "citation": "Client Data Handling Policy, Section 5 (Use in AI systems)",
+    "text": "**5.1** Client data may only be used by an AI application that has\ncompleted intake, been assigned a risk tier, and been explicitly authorized\nfor that data classification in its production readiness assessment.\n\n**5.2** Client-facing AI-generated communications that reference specific\naccount or portfolio data require review by the accountable human reviewer\nbefore being sent (see the Human-in-the-Loop Framework)."
+  },
+  {
+    "id": "CHK-023",
+    "policyId": "POL-CLI-01",
+    "policyTitle": "Client Data Handling Policy",
+    "lastReviewed": "2026-03-20",
+    "sectionNum": "6",
+    "sectionTitle": "Client rights requests",
+    "citation": "Client Data Handling Policy, Section 6 (Client rights requests)",
+    "text": "**6.1** Requests from a client to access, correct, or delete their data are\nrouted to Client Services and Data Governance jointly, with a target\nresponse time of 15 business days."
+  },
+  {
+    "id": "CHK-024",
+    "policyId": "POL-CLI-01",
+    "policyTitle": "Client Data Handling Policy",
+    "lastReviewed": "2026-03-20",
+    "sectionNum": "7",
+    "sectionTitle": "Enforcement",
+    "citation": "Client Data Handling Policy, Section 7 (Enforcement)",
+    "text": "Violations are reportable under the Compliance Escalation Procedure\n(POL-COMP-01)."
+  },
+  {
+    "id": "CHK-025",
+    "policyId": "POL-COMP-01",
+    "policyTitle": "Compliance Escalation Procedure",
+    "lastReviewed": "2026-04-18",
+    "sectionNum": "1",
+    "sectionTitle": "Purpose",
+    "citation": "Compliance Escalation Procedure, Section 1 (Purpose)",
+    "text": "Defines how employees report a suspected compliance violation, policy\nconcern, or AI system issue, and the timeline the firm commits to in\nresponse."
+  },
+  {
+    "id": "CHK-026",
+    "policyId": "POL-COMP-01",
+    "policyTitle": "Compliance Escalation Procedure",
+    "lastReviewed": "2026-04-18",
+    "sectionNum": "2",
+    "sectionTitle": "How to report",
+    "citation": "Compliance Escalation Procedure, Section 2 (How to report)",
+    "text": "**2.1** Reports may be submitted via: the in-application \"Flag for review\"\naction (for AI-related concerns), the Compliance hotline, direct report to\na manager, or direct report to the Chief Compliance Officer. Anonymous\nreporting is supported."
+  },
+  {
+    "id": "CHK-027",
+    "policyId": "POL-COMP-01",
+    "policyTitle": "Compliance Escalation Procedure",
+    "lastReviewed": "2026-04-18",
+    "sectionNum": "3",
+    "sectionTitle": "Response timeline",
+    "citation": "Compliance Escalation Procedure, Section 3 (Response timeline)",
+    "text": "**3.1** Acknowledgment of receipt: within one (1) business day.\n\n**3.2** Initial triage and severity assignment: within two (2) business\ndays of acknowledgment.\n\n**3.3** For issues assigned Critical severity, containment action begins\nimmediately upon triage, without waiting for full investigation.\n\n**3.4** Target resolution or documented interim response: within fifteen\n(15) business days for Moderate/High severity; within three (3) business\ndays for Critical severity."
+  },
+  {
+    "id": "CHK-028",
+    "policyId": "POL-COMP-01",
+    "policyTitle": "Compliance Escalation Procedure",
+    "lastReviewed": "2026-04-18",
+    "sectionNum": "4",
+    "sectionTitle": "AI-specific escalations",
+    "citation": "Compliance Escalation Procedure, Section 4 (AI-specific escalations)",
+    "text": "**4.1** Reports concerning an AI application's output (e.g., an incorrect\ncompliance answer, a suspected data-handling issue, or a suspected\nprompt-injection attempt) are routed jointly to the AI Governance Program\nLead and Compliance, and are logged against the relevant application's\nrecord in the AI Application Inventory.\n\n**4.2** The AI Governance Program Lead determines whether an AI-related\nreport constitutes a \"reportable incident\" under the AI Governance\nStandard (POL-AI-08) \u2014 generally: a confirmed critical test/control\nfailure, a confirmed data exposure, or a confirmed control breach \u2014 and, if\nso, opens a formal incident record."
+  },
+  {
+    "id": "CHK-029",
+    "policyId": "POL-COMP-01",
+    "policyTitle": "Compliance Escalation Procedure",
+    "lastReviewed": "2026-04-18",
+    "sectionNum": "5",
+    "sectionTitle": "Non-retaliation",
+    "citation": "Compliance Escalation Procedure, Section 5 (Non-retaliation)",
+    "text": "**5.1** Retaliation against anyone who reports a concern in good faith is\nprohibited and is itself a reportable violation."
+  },
+  {
+    "id": "CHK-030",
+    "policyId": "POL-COMP-01",
+    "policyTitle": "Compliance Escalation Procedure",
+    "lastReviewed": "2026-04-18",
+    "sectionNum": "6",
+    "sectionTitle": "Committee notification",
+    "citation": "Compliance Escalation Procedure, Section 6 (Committee notification)",
+    "text": "**6.1** All High- and Critical-severity reports involving an AI application\nare summarized for the AI Governance Committee at its next scheduled\nsession, regardless of resolution status."
+  },
+  {
+    "id": "CHK-031",
+    "policyId": "POL-DATA-01",
+    "policyTitle": "Data Classification Policy",
+    "lastReviewed": "2026-05-12",
+    "sectionNum": "1",
+    "sectionTitle": "Purpose",
+    "citation": "Data Classification Policy, Section 1 (Purpose)",
+    "text": "Defines the firm's data classification tiers and the handling requirements\nattached to each, so that every system \u2014 including AI systems \u2014 can apply\nconsistent access and protection controls."
+  },
+  {
+    "id": "CHK-032",
+    "policyId": "POL-DATA-01",
+    "policyTitle": "Data Classification Policy",
+    "lastReviewed": "2026-05-12",
+    "sectionNum": "2",
+    "sectionTitle": "Classification tiers",
+    "citation": "Data Classification Policy, Section 2 (Classification tiers)",
+    "text": "Listed from lowest to highest sensitivity:\n\n**2.1 Public** \u2014 Information the firm has approved for unrestricted external\nrelease (e.g., published marketing material, public website content).\n\n**2.2 Internal** \u2014 Information intended for firm employees generally; no\nmaterial harm if seen by other employees, but not for external release\n(e.g., internal process documentation, non-sensitive meeting notes).\n\n**2.3 Confidential** \u2014 Information that would cause competitive, financial,\nor reputational harm if disclosed (e.g., investment research prior to\npublication, vendor contract terms, non-public financial data).\n\n**2.4 Restricted** \u2014 The highest classification tier. Includes client PII,\nSocial Security Numbers, account numbers, MNPI, and employee personal data.\nRestricted data requires named-individual access approval \u2014 role-based\naccess alone is not sufficient \u2014 and may not be used to train or fine-tune\nany AI model."
+  },
+  {
+    "id": "CHK-033",
+    "policyId": "POL-DATA-01",
+    "policyTitle": "Data Classification Policy",
+    "lastReviewed": "2026-05-12",
+    "sectionNum": "3",
+    "sectionTitle": "Labeling requirement",
+    "citation": "Data Classification Policy, Section 3 (Labeling requirement)",
+    "text": "**3.1** All documents and datasets must be labeled with their classification\ntier at creation or ingestion. Systems (including AI retrieval indices)\nthat ingest a data source must preserve and enforce that label."
+  },
+  {
+    "id": "CHK-034",
+    "policyId": "POL-DATA-01",
+    "policyTitle": "Data Classification Policy",
+    "lastReviewed": "2026-05-12",
+    "sectionNum": "4",
+    "sectionTitle": "AI-specific handling",
+    "citation": "Data Classification Policy, Section 4 (AI-specific handling)",
+    "text": "**4.1** No AI application may include Restricted-classified data in a\nretrieval index available to a customer-facing application.\n\n**4.2** AI system prompt and response logs are themselves classified at the\nlevel of the most sensitive data they contain, and are retained for a\nmaximum of 400 days, after which they are automatically purged unless under\nlegal hold."
+  },
+  {
+    "id": "CHK-035",
+    "policyId": "POL-DATA-01",
+    "policyTitle": "Data Classification Policy",
+    "lastReviewed": "2026-05-12",
+    "sectionNum": "5",
+    "sectionTitle": "Access review",
+    "citation": "Data Classification Policy, Section 5 (Access review)",
+    "text": "**5.1** Access to Confidential and Restricted data sources is reviewed at\nleast semi-annually by the data owner."
+  },
+  {
+    "id": "CHK-036",
+    "policyId": "POL-DATA-01",
+    "policyTitle": "Data Classification Policy",
+    "lastReviewed": "2026-05-12",
+    "sectionNum": "6",
+    "sectionTitle": "Enforcement",
+    "citation": "Data Classification Policy, Section 6 (Enforcement)",
+    "text": "Mishandling of classified data is reportable under the Compliance\nEscalation Procedure (POL-COMP-01) and may result in disciplinary action."
+  },
+  {
+    "id": "CHK-037",
+    "policyId": "POL-TRD-01",
+    "policyTitle": "Employee Trading Policy",
+    "lastReviewed": "2023-08-15",
+    "sectionNum": "1",
+    "sectionTitle": "Purpose",
+    "citation": "Employee Trading Policy, Section 1 (Purpose)",
+    "text": "Establishes rules for personal securities trading by employees to prevent\nconflicts of interest and misuse of material non-public information (MNPI)."
+  },
+  {
+    "id": "CHK-038",
+    "policyId": "POL-TRD-01",
+    "policyTitle": "Employee Trading Policy",
+    "lastReviewed": "2023-08-15",
+    "sectionNum": "2",
+    "sectionTitle": "Pre-clearance requirement",
+    "citation": "Employee Trading Policy, Section 2 (Pre-clearance requirement)",
+    "text": "**2.1** Before executing any personal trade in an individual equity or bond\n(excluding broad-based index funds and ETFs holding 25+ underlying names),\nan employee must obtain written pre-clearance from Compliance via the\nfirm's trading pre-clearance system.\n\n**2.2** Pre-clearance approval is valid for two (2) business days. If the\ntrade is not executed within that window, a new pre-clearance request is\nrequired.\n\n**2.3** Employees may not trade during a firm-designated blackout period\nexcept under a documented hardship exception approved in advance by the\nChief Compliance Officer."
+  },
+  {
+    "id": "CHK-039",
+    "policyId": "POL-TRD-01",
+    "policyTitle": "Employee Trading Policy",
+    "lastReviewed": "2023-08-15",
+    "sectionNum": "3",
+    "sectionTitle": "Holding period",
+    "citation": "Employee Trading Policy, Section 3 (Holding period)",
+    "text": "**3.1** Securities purchased under pre-clearance must be held for a minimum\nof thirty (30) calendar days, absent a documented exception approved by\nCompliance."
+  },
+  {
+    "id": "CHK-040",
+    "policyId": "POL-TRD-01",
+    "policyTitle": "Employee Trading Policy",
+    "lastReviewed": "2023-08-15",
+    "sectionNum": "4",
+    "sectionTitle": "Restricted transactions",
+    "citation": "Employee Trading Policy, Section 4 (Restricted transactions)",
+    "text": "**4.1** Employees may not short-sell securities of Meridian Point Capital's\nparent company or any firm-affiliated entity, under any circumstances.\n\n**4.2** Employees in possession of MNPI must not trade the affected\nsecurity and must report the situation to Compliance immediately."
+  },
+  {
+    "id": "CHK-041",
+    "policyId": "POL-TRD-01",
+    "policyTitle": "Employee Trading Policy",
+    "lastReviewed": "2023-08-15",
+    "sectionNum": "5",
+    "sectionTitle": "Reporting",
+    "citation": "Employee Trading Policy, Section 5 (Reporting)",
+    "text": "**5.1** Employees must report all personal brokerage accounts to\nCompliance and arrange duplicate statement delivery within 10 days of\naccount opening."
+  },
+  {
+    "id": "CHK-042",
+    "policyId": "POL-TRD-01",
+    "policyTitle": "Employee Trading Policy",
+    "lastReviewed": "2023-08-15",
+    "sectionNum": "6",
+    "sectionTitle": "Enforcement",
+    "citation": "Employee Trading Policy, Section 6 (Enforcement)",
+    "text": "Violations may result in trading restrictions, disgorgement of profits, or\ndisciplinary action up to and including termination."
+  },
+  {
+    "id": "CHK-043",
+    "policyId": "POL-SEC-01",
+    "policyTitle": "Information Security Policy",
+    "lastReviewed": "2026-06-05",
+    "sectionNum": "1",
+    "sectionTitle": "Purpose",
+    "citation": "Information Security Policy, Section 1 (Purpose)",
+    "text": "Establishes baseline security controls for all firm systems, including AI\nsystems and the data pipelines that feed them."
+  },
+  {
+    "id": "CHK-044",
+    "policyId": "POL-SEC-01",
+    "policyTitle": "Information Security Policy",
+    "lastReviewed": "2026-06-05",
+    "sectionNum": "2",
+    "sectionTitle": "Authentication",
+    "citation": "Information Security Policy, Section 2 (Authentication)",
+    "text": "**2.1** Multi-factor authentication (MFA) is required for access to any\nsystem that stores or processes Confidential- or Restricted-classified data\n(per POL-DATA-01), including AI application admin consoles and retrieval\nindex management tools."
+  },
+  {
+    "id": "CHK-045",
+    "policyId": "POL-SEC-01",
+    "policyTitle": "Information Security Policy",
+    "lastReviewed": "2026-06-05",
+    "sectionNum": "3",
+    "sectionTitle": "Encryption",
+    "citation": "Information Security Policy, Section 3 (Encryption)",
+    "text": "**3.1** Data at rest classified Confidential or Restricted must use\nfirm-approved encryption (AES-256 or equivalent). Data in transit must use\nTLS 1.2 or higher."
+  },
+  {
+    "id": "CHK-046",
+    "policyId": "POL-SEC-01",
+    "policyTitle": "Information Security Policy",
+    "lastReviewed": "2026-06-05",
+    "sectionNum": "4",
+    "sectionTitle": "Physical security",
+    "citation": "Information Security Policy, Section 4 (Physical security)",
+    "text": "**4.1** The firm's primary data center requires badge access, visitor\nlogging, and 24/7 monitored CCTV; server racks holding Restricted data\nrequire a secondary access-card zone."
+  },
+  {
+    "id": "CHK-047",
+    "policyId": "POL-SEC-01",
+    "policyTitle": "Information Security Policy",
+    "lastReviewed": "2026-06-05",
+    "sectionNum": "5",
+    "sectionTitle": "AI-specific security controls",
+    "citation": "Information Security Policy, Section 5 (AI-specific security controls)",
+    "text": "**5.1** AI applications must enforce instruction-hierarchy protections so\nthat content retrieved from documents or user input cannot override system\n-level instructions (see risk R-07 in the AI Risk & Control Matrix).\n\n**5.2** AI applications must enforce the requesting user's existing\nrole-based access permissions at query time; the AI layer may never grant\naccess beyond what the user already holds.\n\n**5.3** Rate limiting and anomaly detection must be applied to any AI\napplication with an open text input, to reduce risk of data-extraction-style\nquerying."
+  },
+  {
+    "id": "CHK-048",
+    "policyId": "POL-SEC-01",
+    "policyTitle": "Information Security Policy",
+    "lastReviewed": "2026-06-05",
+    "sectionNum": "6",
+    "sectionTitle": "Vulnerability management",
+    "citation": "Information Security Policy, Section 6 (Vulnerability management)",
+    "text": "**6.1** AI applications are included in the standard application security\nreview and annual penetration testing program."
+  },
+  {
+    "id": "CHK-049",
+    "policyId": "POL-SEC-01",
+    "policyTitle": "Information Security Policy",
+    "lastReviewed": "2026-06-05",
+    "sectionNum": "7",
+    "sectionTitle": "Incident response",
+    "citation": "Information Security Policy, Section 7 (Incident response)",
+    "text": "**7.1** Suspected security incidents involving an AI system are reported\nimmediately per the Compliance Escalation Procedure and may trigger\nkill-switch procedures under the Production Readiness Assessment."
+  },
+  {
+    "id": "CHK-050",
+    "policyId": "POL-SEC-01",
+    "policyTitle": "Information Security Policy",
+    "lastReviewed": "2026-06-05",
+    "sectionNum": "8",
+    "sectionTitle": "Enforcement",
+    "citation": "Information Security Policy, Section 8 (Enforcement)",
+    "text": "Non-compliance may result in access revocation and disciplinary action."
+  },
+  {
+    "id": "CHK-051",
+    "policyId": "POL-VEN-01",
+    "policyTitle": "Third-Party Risk Policy",
+    "lastReviewed": "2026-01-30",
+    "sectionNum": "1",
+    "sectionTitle": "Purpose",
+    "citation": "Third-Party Risk Policy, Section 1 (Purpose)",
+    "text": "Governs onboarding, ongoing monitoring, and offboarding of third-party\nvendors, including AI model and platform providers, who process firm or\nclient data."
+  },
+  {
+    "id": "CHK-052",
+    "policyId": "POL-VEN-01",
+    "policyTitle": "Third-Party Risk Policy",
+    "lastReviewed": "2026-01-30",
+    "sectionNum": "2",
+    "sectionTitle": "Vendor onboarding",
+    "citation": "Third-Party Risk Policy, Section 2 (Vendor onboarding)",
+    "text": "**2.1** Before any firm data is shared with a prospective vendor, the vendor\nmust complete: (a) a security questionnaire, (b) a SOC 2 Type II report\nreview (or equivalent), (c) a subprocessor disclosure list review, and\n(d) a signed Data Processing Agreement (DPA) covering the specific data\nclassifications to be shared.\n\n**2.2** No Confidential- or Restricted-classified data (per POL-DATA-01) may\nbe shared with a vendor absent a signed DPA covering that classification."
+  },
+  {
+    "id": "CHK-053",
+    "policyId": "POL-VEN-01",
+    "policyTitle": "Third-Party Risk Policy",
+    "lastReviewed": "2026-01-30",
+    "sectionNum": "3",
+    "sectionTitle": "AI model providers specifically",
+    "citation": "Third-Party Risk Policy, Section 3 (AI model providers specifically)",
+    "text": "**3.1** AI model/API providers are additionally required to: (a) attest to\ndata-residency region(s) for processing, (b) provide a contractual\ncommitment that firm data is not used to train the provider's models absent\nexplicit opt-in, and (c) support model version pinning so the firm can\ncontrol when an underlying model changes."
+  },
+  {
+    "id": "CHK-054",
+    "policyId": "POL-VEN-01",
+    "policyTitle": "Third-Party Risk Policy",
+    "lastReviewed": "2026-01-30",
+    "sectionNum": "4",
+    "sectionTitle": "Ongoing monitoring",
+    "citation": "Third-Party Risk Policy, Section 4 (Ongoing monitoring)",
+    "text": "**4.1** Vendor SOC 2 reports and subprocessor lists are re-reviewed\nannually, or immediately upon a reported vendor security incident."
+  },
+  {
+    "id": "CHK-055",
+    "policyId": "POL-VEN-01",
+    "policyTitle": "Third-Party Risk Policy",
+    "lastReviewed": "2026-01-30",
+    "sectionNum": "5",
+    "sectionTitle": "Incident notification",
+    "citation": "Third-Party Risk Policy, Section 5 (Incident notification)",
+    "text": "**5.1** Vendors are contractually required to notify the firm of any\nsecurity incident affecting firm data within 48 hours of the vendor's own\ndiscovery.\n\n**5.2** Upon notification, Third-Party Risk Management opens an incident\nrecord and follows the Incident / Remediation Management process (see the\nContinuous Monitoring Framework)."
+  },
+  {
+    "id": "CHK-056",
+    "policyId": "POL-VEN-01",
+    "policyTitle": "Third-Party Risk Policy",
+    "lastReviewed": "2026-01-30",
+    "sectionNum": "6",
+    "sectionTitle": "Concentration risk",
+    "citation": "Third-Party Risk Policy, Section 6 (Concentration risk)",
+    "text": "**6.1** For HIGH and CRITICAL risk-tier AI applications, a documented\nsecondary-provider failover option must be identified and tested at least\nannually."
+  },
+  {
+    "id": "CHK-057",
+    "policyId": "POL-VEN-01",
+    "policyTitle": "Third-Party Risk Policy",
+    "lastReviewed": "2026-01-30",
+    "sectionNum": "7",
+    "sectionTitle": "Deprecation / end-of-life",
+    "citation": "Third-Party Risk Policy, Section 7 (Deprecation / end-of-life)",
+    "text": "**7.1** Vendor contracts for AI model providers must include a minimum\n90-day notice period before deprecating a model version in production use."
+  },
+  {
+    "id": "CHK-058",
+    "policyId": "POL-VEN-01",
+    "policyTitle": "Third-Party Risk Policy",
+    "lastReviewed": "2026-01-30",
+    "sectionNum": "8",
+    "sectionTitle": "Offboarding",
+    "citation": "Third-Party Risk Policy, Section 8 (Offboarding)",
+    "text": "**8.1** Upon vendor offboarding, all firm data held by the vendor must be\nreturned or certified destroyed within 30 days."
+  }
+]
